@@ -1,15 +1,14 @@
 Blockly has a large number of blocks. They are divided into the following categories:
 
-Logic (including If/Else)
-Loops
-Math
-Text
-Lists
-Colour
-Variables
-Functions
+## Logic (including If/Else)
+## Loops
+## Math
+## Text
+## Lists
+## Colour
+## Variables
+## Functions
 A Blockly application will choose which (if any) of these default blocks are present. Additionally, most applications will also create their own custom blocks.
 
 
-We use BrowserStack to run our js test in different Browser, which is awesome. 
-https://avatars0.githubusercontent.com/u/1119453?v=3&s=200
+We use BrowserStack to run our js tests cross browser, cross platform. it's provided awesome browser testing support. See more detail at  https://www.browserstack.com/ ![](https://avatars0.githubusercontent.com/u/1119453?v=3&s=200)
