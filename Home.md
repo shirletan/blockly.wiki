@@ -1,6 +1,6 @@
 Blockly has a large number of blocks. They are divided into the following categories:
 
-#Function
+# Categories
 ## Logic (including If/Else)
 ## Loops
 ## Math
